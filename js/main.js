@@ -5,8 +5,8 @@
    ========================================================================== */
 
 const CONFIG = {
-  // Drop your Party City logo into imgs/ with this filename (or update the path here)
-  logoPath: "imgs/party-city-logo.png",
+  // Party City logo in the top header banner
+  logoPath: "imgs/Party-City-Logo-Transparent.png",
 
   // Set to false if you want students to be able to submit without filling every slot
   requireFullSelection: true,
@@ -69,58 +69,134 @@ const CONFIG = {
   ],
 
   // Add, remove, or rename items here. Drop matching photos into your imgs/ folder.
-  decorations: {
+decorations: {
     large: [
-      { id: "large-1", name: "Large Item Placeholder 1", desc: "e.g., 8ft Pre-Lit Christmas Tree", img: "imgs/large-1.jpg" },
-      { id: "large-2", name: "Large Item Placeholder 2", desc: "e.g., Giant Lawn Inflatable Santa", img: "imgs/large-2.jpg" },
-      { id: "large-3", name: "Large Item Placeholder 3", desc: "e.g., Illuminated Reindeer & Sleigh", img: "imgs/large-3.jpg" },
-      { id: "large-4", name: "Large Item Placeholder 4", desc: "e.g., Oversized Holiday Archway", img: "imgs/large-4.jpg" }
+      {
+        id: "large-pre-lit-christmas-tree",
+        name: "Pre-Lit Christmas Tree",
+        desc: "Full-size pre-lit Christmas tree ready for your living room or main display area.",
+        img: "imgs/large-pre-lit-christmas-tree.jpg"
+      },
+      {
+        id: "large-inflatable-santa",
+        name: "Inflatable Santa",
+        desc: "Oversized lawn inflatable Santa Claus with built-in illumination.",
+        img: "imgs/large-inflatable-santa.jpg"
+      },
+      {
+        id: "large-led-deer",
+        name: "LED Reindeer Display",
+        desc: "Glowing wire-frame LED reindeer centerpiece for outdoor yards.",
+        img: "imgs/large-led-deer.jpg"
+      },
+      {
+        id: "large-led-snowman",
+        name: "LED Snowman",
+        desc: "Large illuminated snowman figure to brighten your front lawn.",
+        img: "imgs/large-led-snowman.jpg"
+      }
     ],
     medium: [
-      { id: "medium-1", name: "Medium Item Placeholder 1", desc: "e.g., Light-Up Nutcracker Statue", img: "imgs/medium-1.jpg" },
-      { id: "medium-2", name: "Medium Item Placeholder 2", desc: "e.g., Frosted Porch Pine Pair", img: "imgs/medium-2.jpg" },
-      { id: "medium-3", name: "Medium Item Placeholder 3", desc: "e.g., Oversized Gift Box Stack", img: "imgs/medium-3.jpg" },
-      { id: "medium-4", name: "Medium Item Placeholder 4", desc: "e.g., Animated Snowman Display", img: "imgs/medium-4.jpg" },
-      { id: "medium-5", name: "Medium Item Placeholder 5", desc: "e.g., Mantel Village Set", img: "imgs/medium-5.jpg" }
+      {
+        id: "medium-porch-christmas-tree",
+        name: "Porch Christmas Tree",
+        desc: "Compact decorated evergreen tree sized for porches and entryways.",
+        img: "imgs/medium-porch-christmas-tree.jpg"
+      },
+      {
+        id: "medium-nutcracker",
+        name: "Classic Nutcracker",
+        desc: "Standing holiday nutcracker statue ideal for doorways or mantels.",
+        img: "imgs/medium-nutcracker.jpg"
+      },
+      {
+        id: "medium-gift-stack",
+        name: "Holiday Gift Stack",
+        desc: "Decorative stack of wrapped holiday gift boxes for porch or tree displays.",
+        img: "imgs/medium-gift-stack.jpg"
+      },
+      {
+        id: "medium-garland-trim",
+        name: "Festive Garland Trim",
+        desc: "Lush pine garland trim for railings, doorframes, or fireplace mantels.",
+        img: "imgs/medium-garland-trim.jpg"
+      },
+      {
+        id: "medium-planter",
+        name: "Holiday Porch Planter",
+        desc: "Seasonal greenery arrangement in a decorative winter planter.",
+        img: "imgs/medium-planter.jpg"
+      }
     ],
     small: [
-      { id: "small-1", name: "Small Item Placeholder 1", desc: "e.g., Classic Pine Door Wreath", img: "imgs/small-1.jpg" },
-      { id: "small-2", name: "Small Item Placeholder 2", desc: "e.g., Pre-Lit Staircase Garland", img: "imgs/small-2.jpg" },
-      { id: "small-3", name: "Small Item Placeholder 3", desc: "e.g., Holiday Table Centerpiece", img: "imgs/small-3.jpg" },
-      { id: "small-4", name: "Small Item Placeholder 4", desc: "e.g., Set of Velvet Stockings", img: "imgs/small-4.jpg" },
-      { id: "small-5", name: "Small Item Placeholder 5", desc: "e.g., Pathway Candy Cane Stakes", img: "imgs/small-5.jpg" },
-      { id: "small-6", name: "Small Item Placeholder 6", desc: "e.g., Decorative Lantern Trio", img: "imgs/small-6.jpg" }
+      {
+        id: "small-door-wreath",
+        name: "Classic Door Wreath",
+        desc: "Traditional evergreen wreath accented for your front door.",
+        img: "imgs/small-door-wreath.jpg"
+      },
+      {
+        id: "small-wood-wreath",
+        name: "Rustic Wood Wreath",
+        desc: "Warm wooden holiday wreath for a cozy, rustic accent.",
+        img: "imgs/small-wood-wreath.jpg"
+      },
+      {
+        id: "small-door-hanger",
+        name: "Holiday Door Hanger",
+        desc: "Festive hanging sign to welcome guests at your entrance.",
+        img: "imgs/small-door-hanger.jpg"
+      },
+      {
+        id: "small-hanging-bells",
+        name: "Hanging Holiday Bells",
+        desc: "Classic decorative bells for doors, walls, or entry hooks.",
+        img: "imgs/small-hanging-bells.jpg"
+      },
+      {
+        id: "small-light-up-santa",
+        name: "Light-Up Santa Accent",
+        desc: "Small illuminated Santa figure for tabletops, shelves, or steps.",
+        img: "imgs/small-light-up-santa.jpg"
+      },
+      {
+        id: "small-porch-snowman",
+        name: "Porch Snowman Accent",
+        desc: "Small decorative snowman accent for front steps or windowsills.",
+        img: "imgs/small-porch-snowman.jpg"
+      }
     ]
   },
 
   // The first option (addonPrice: 0) is included with every package.
   lights: [
     {
-      id: "lights-basic",
-      name: "Basic String Lights",
+      id: "light-white-string-lights",
+      name: "White String Lights (Basic)",
       desc: "Standard warm white string lights included with your rental package.",
+      img: "imgs/light-white-string-lights.jpg",
       addonPrice: 0
     },
     {
-      id: "lights-multicolor",
-      name: "Multi-Color LED Lights",
-      desc: "Upgrade to multi-color LED lights for a vibrant holiday display.",
+      id: "light-multicolour-lights",
+      name: "Multicolour Lights",
+      desc: "Vibrant multicolour holiday lights for rooflines, bushes, and framing.",
+      img: "imgs/light-multicolour-lights.jpg",
       addonPrice: 45
     },
-    {
-      id: "lights-icicle",
-      name: "Shimmering Icicle Lights",
-      desc: "Placeholder upgrade (e.g., Shimmering Icicle & Tree Wrap Lights).",
+{
+      id: "light-icicle-lights",
+      name: "Icicle Lights",
+      desc: "Cascading icicle light strands along eaves, rooflines, and railings.",
+      img: "imgs/light-icicle-lights.jpg",
       addonPrice: 75
-    },
-    {
-      id: "lights-smart",
-      name: "App-Controlled Musical Light Show",
-      desc: "Placeholder upgrade (e.g., App-Controlled Musical Light Show).",
-      addonPrice: 120
     }
   ]
 };
+
+/* ==========================================================================
+   APPLICATION STATE & LOGIC
+   ========================================================================== */
 
 /* ==========================================================================
    APPLICATION STATE & LOGIC
@@ -443,14 +519,30 @@ function renderLights() {
     card.setAttribute("tabindex", "0");
 
     card.innerHTML = `
-      <div class="light-card-top">
-        <h3>${light.name}</h3>
-        <span class="light-price-tag${isIncluded ? " included" : ""}">
-          ${isIncluded ? "Included" : "+$" + light.addonPrice}
-        </span>
+      <div class="item-img-wrap">
+        <img src="${light.img}" alt="${light.name}" />
+        <div class="img-placeholder hidden">
+          <strong>Image Placeholder</strong>
+          <span>${light.img}</span>
+        </div>
       </div>
-      <p>${light.desc}</p>
+      <div class="light-card-body">
+        <div class="light-card-top">
+          <h3>${light.name}</h3>
+          <span class="light-price-tag${isIncluded ? " included" : ""}">
+            ${isIncluded ? "Included" : "+$" + light.addonPrice}
+          </span>
+        </div>
+        <p>${light.desc}</p>
+      </div>
     `;
+
+    const imgEl = card.querySelector("img");
+    const placeholderEl = card.querySelector(".img-placeholder");
+    imgEl.addEventListener("error", () => {
+      imgEl.classList.add("hidden");
+      placeholderEl.classList.remove("hidden");
+    });
 
     const selectLight = () => {
       state.selectedLightId = light.id;

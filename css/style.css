@@ -99,9 +99,24 @@ body {
 
 main {
   flex: 1;
-  padding: 32px 0 48px;
+  padding: 20px 0 48px;
 }
 
+/* Festive Flex Logo (under header banner, above steps) */
+.service-logo-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 4px 0 24px;
+}
+
+.service-logo {
+  max-height: 110px;
+  max-width: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
 /* Stepper */
 .stepper {
   display: flex;
@@ -457,18 +472,18 @@ main {
 /* Lights Grid */
 .lights-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
 }
 
 .light-card {
   border: 2px solid var(--border-color);
   border-radius: 10px;
-  padding: 16px;
+  overflow: hidden;
+  background: #ffffff;
   cursor: pointer;
   display: flex;
   flex-direction: column;
-  gap: 6px;
   transition: border-color 0.15s ease, background 0.15s ease;
 }
 
@@ -479,6 +494,14 @@ main {
 .light-card.selected {
   border-color: var(--pc-red);
   background: #fff8f9;
+}
+
+.light-card-body {
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex: 1;
 }
 
 .light-card-top {
@@ -759,10 +782,16 @@ main {
 .site-footer {
   background: #ffffff;
   border-top: 1px solid var(--border-color);
-  padding: 18px 0;
+  padding: 20px 0;
   text-align: center;
   color: var(--text-muted);
   font-size: 0.85rem;
+}
+
+.footer-disclaimer {
+  margin-top: 6px;
+  font-size: 0.78rem;
+  color: #7c8594;
 }
 
 @media (max-width: 640px) {
