@@ -29,7 +29,7 @@ const CONFIG = {
       tierLabel: "Starter Tier",
       name: "Basic Package",
       price: 199,
-      description: "Placeholder description for the lower-priced starter rental package.",
+      description: "Our basic package with everything you need to celebrate this holiday season.",
       limits: {
         large: 1,
         medium: 2,
@@ -41,7 +41,7 @@ const CONFIG = {
       tierLabel: "Most Popular",
       name: "Standard Package",
       price: 349,
-      description: "Placeholder description for the middle-tier holiday rental package.",
+      description: "Our standard package with a great selection of decorations for a festive look.",
       limits: {
         large: 2,
         medium: 3,
@@ -53,7 +53,7 @@ const CONFIG = {
       tierLabel: "Full Experience",
       name: "Premium Package",
       price: 499,
-      description: "Placeholder description for the premium all-out rental package.",
+      description: "Our premium package for those who want the full festive experience.",
       limits: {
         large: 3,
         medium: 4,
