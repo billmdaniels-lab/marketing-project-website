@@ -28,7 +28,7 @@ const CONFIG = {
       id: "package-a",
       tierLabel: "Starter Tier",
       name: "Basic Package",
-      price: 199,
+      price: 299,
       description: "Our basic package with everything you need to celebrate this holiday season.",
       limits: {
         large: 1,
@@ -40,7 +40,7 @@ const CONFIG = {
       id: "package-b",
       tierLabel: "Most Popular",
       name: "Standard Package",
-      price: 349,
+      price: 449,
       description: "Our standard package with a great selection of decorations for a festive look.",
       limits: {
         large: 2,
@@ -52,7 +52,7 @@ const CONFIG = {
       id: "package-c",
       tierLabel: "Full Experience",
       name: "Premium Package",
-      price: 499,
+      price: 599,
       description: "Our premium package for those who want the full festive experience.",
       limits: {
         large: 3,
