@@ -9,7 +9,7 @@ const CONFIG = {
   logoPath: "imgs/Party-City-Logo-Transparent.png",
 
   // Set to false if you want students to be able to submit without filling every slot
-  requireFullSelection: true,
+  requireFullSelection: false,
 
   // Seasonal delivery/setup & takedown date picker configuration
   schedule: {
@@ -18,7 +18,7 @@ const CONFIG = {
     minSetupDate: "2026-11-15",
     maxSetupDate: "2026-12-23",
     defaultTakedownDate: "2027-01-05",
-    minTakedownDate: "2026-12-26",
+    minTakedownDate: "2027-01-02",
     maxTakedownDate: "2027-01-31",
     defaultTimeWindow: "Morning (9:00 AM - 12:00 PM)"
   },
@@ -27,7 +27,7 @@ const CONFIG = {
     {
       id: "package-a",
       tierLabel: "Starter Tier",
-      name: "Package A",
+      name: "Basic Package",
       price: 199,
       description: "Placeholder description for the lower-priced starter rental package.",
       limits: {
@@ -39,7 +39,7 @@ const CONFIG = {
     {
       id: "package-b",
       tierLabel: "Most Popular",
-      name: "Package B",
+      name: "Standard Package",
       price: 349,
       description: "Placeholder description for the middle-tier holiday rental package.",
       limits: {
@@ -51,7 +51,7 @@ const CONFIG = {
     {
       id: "package-c",
       tierLabel: "Full Experience",
-      name: "Package C",
+      name: "Premium Package",
       price: 499,
       description: "Placeholder description for the premium all-out rental package.",
       limits: {
